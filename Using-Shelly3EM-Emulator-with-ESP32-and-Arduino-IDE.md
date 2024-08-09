@@ -1,0 +1,1 @@
+Using Shelly3EM Emulator with ESP32 and Arduino IDE
