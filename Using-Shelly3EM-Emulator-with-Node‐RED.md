@@ -8,7 +8,7 @@ There are several options, such as using a Raspberry Pi or a simple Notebook.
 The installation methods are also described on the above mentioned website.
 
 
-**Note**: The standard port, which is used to access you Node-RED environment is “1880”. You need to change this port to the port “80”. This is necessary, because the “real” Shelly3EM communicates via this port and also the request (done by the Stromwächter) are performed using the port 80. This cannot be changed (by us).
+**Note**: The standard port, which is used to access you Node-RED environment is “1880”. You need to change this port to the port “80”. This is necessary, because the “real” Shelly3EM communicates via this port and also the requests (done by the Stromwächter) are performed using the port 80. This cannot be changed (by us).
 
 **So it is mandatory to change the standard port of Node-RED to 80!**
 
